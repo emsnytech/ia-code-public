@@ -4,10 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Démarche Numérique — mises en production</title>
-<meta name="description" content="Cinq ans de mises en production de Démarche Numérique, par nature et par public, et la part faite avec Claude Code.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Les mises en production de Démarche Numérique depuis octobre 2021, par nature et par public, et la part faite avec Claude Code.">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="stylesheet" href="../assets/form26.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script>window.DASH_SOURCES = {"mensuel": "../data/demarche-numerique/mensuel.csv", "categories_mensuel": "../data/demarche-numerique/categories_mensuel.csv", "mises_en_production": "../data/demarche-numerique/mises_en_production.csv"};</script>
@@ -15,30 +13,24 @@
 </head>
 <body>
 <div id="dash-root">
-<nav class="site-nav"><a href="../">← Observatoire</a><a href="../demarche-numerique/">Démarche Numérique · 5 ans</a><a href="../services-publics/">Services publics · 2 ans</a></nav>
+<nav class="site-nav"><a href="../">← Observatoire</a><a href="../demarche-numerique/">Démarche Numérique · depuis 2021</a><a href="../services-publics/">Services publics · depuis 2024</a></nav>
 <style>
 .dn{
-  --f-font:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-font:Arial,Helvetica,"Liberation Sans",sans-serif;
   --f-ink:#1e2022;--f-muted:#5c6066;--f-paper:#fbf9f5;--f-surface:#ffffff;--f-line:#e2dfd7;
-  --f-c0:#b45309;--f-c1:#1d4ed8;--f-c2:#15803d;--f-c3:#0e7490;--f-c4:#6d28d9;--f-c5:#be185d;--f-c6:#4d7c0f;--f-c7:#78716c;
+  --f-c0:#0B5D52;--f-c1:#1d4ed8;--f-c2:#b45309;--f-c3:#0e7490;--f-c4:#6d28d9;--f-c5:#be185d;--f-c6:#4d7c0f;--f-c7:#78716c;
   --f-ok:#15803d;--f-bad:#b91c1c;--f-soft:#f3efe6;
   --color-fg:var(--f-ink);--color-fg-muted:var(--f-muted);--color-bg:var(--f-paper);--color-panel:var(--f-surface);--color-border-line:var(--f-line);
   --color-ok:var(--f-ok);--color-bad:var(--f-bad);
   --cds-chart-muted:#d6d1c6;--cds-chart-grid:var(--f-line);--cds-chart-axis:#a8a39a;--cds-chart-reference:var(--f-muted);
   --cds-text-secondary:var(--f-muted);--cds-surface-popover:var(--f-surface);--cds-border:var(--f-line);--cds-radius:10px;
-  background:var(--f-paper);color:var(--f-ink);font-family:var(--f-font);font-size:17px;line-height:1.55;
+  background:var(--f-paper);color:var(--f-ink);font-family:var(--f-font);font-size:16px;line-height:1.55;
   padding:var(--cds-pad-lg);border-radius:12px;
 }
-@media (prefers-color-scheme: dark){.dn{
-  --f-ink:#f3f4f6;--f-muted:#9ca3af;--f-paper:#18181b;--f-surface:#27272a;--f-line:#3f3f46;
-  --f-c0:#f59e0b;--f-c1:#60a5fa;--f-c2:#4ade80;--f-c3:#22d3ee;--f-c4:#a78bfa;--f-c5:#f472b6;--f-c6:#a3e635;--f-c7:#a8a29e;
-  --f-ok:#4ade80;--f-bad:#f87171;--f-soft:#3a2a12;
-  --cds-chart-muted:#52525b;--cds-chart-axis:#71717a;
-}}
-.dn h1,.dn h2,.dn h3{font-family:var(--f-font);font-weight:800;letter-spacing:-.01em}
-.dn h1{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15}
-.dn .big{font-family:var(--f-font)!important;font-weight:800!important;color:var(--f-c0)}
-.dn a{color:var(--f-c1)}
+.dn h1,.dn h2,.dn h3{font-family:var(--f-font);font-weight:700;letter-spacing:-.01em}
+.dn h1{font-size:clamp(28px,4.4vw,44px)!important;line-height:1.15;font-weight:700!important}
+.dn .big{font-family:var(--f-font)!important;font-weight:700!important;color:var(--f-c0)}
+.dn a{color:var(--f-c0)}
 .dn .tabs button[aria-selected=true]{border-bottom-color:var(--f-c0)!important;font-weight:700}
 .dn .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--f-c0);margin:0 0 .3rem}
 .dn{font-family:var(--f-font);display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
@@ -63,7 +55,7 @@
 .dn .mhead{display:flex;justify-content:space-between;gap:var(--cds-gap-sm);align-items:baseline}
 .dn .legend{display:flex;gap:var(--cds-gap-md);flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm)}
 .dn .sw{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.35rem;vertical-align:-1px}
-.dn .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);display:none;white-space:nowrap;z-index:2}
+.dn .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);display:none;white-space:nowrap;z-index:2}
 .dn .tip .d{color:var(--cds-text-secondary)}
 .dn table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
 .dn th,.dn td{text-align:left;padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
@@ -77,7 +69,9 @@
 .dn .tools input[type=search]{flex:1;min-width:12rem}
 .dn .tag{display:inline-block;padding:0 .4rem;border-radius:999px;font-size:var(--cds-font-size-caption)}
 .dn .tag.oui{background:color-mix(in srgb,var(--color-ok) 15%,transparent);color:var(--color-ok)}
-.dn a{color:inherit}
+.dn a{color:var(--f-c0)}
+.dn .tabs button{min-height:44px}
+.dn :focus-visible{outline:3px solid var(--f-c0);outline-offset:2px}
 .dn .fail{display:flex;align-items:center;justify-content:center;gap:.4rem;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);min-height:inherit}
 .dn .fail i{width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad);display:inline-block}
 .dn [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
@@ -113,7 +107,7 @@
 
   <div class="pane" id="ensemble">
     <div class="tiles" id="kpis">
-      <div class="card"><div class="lab">Évolutions en production · 5 ans</div><div class="big dash-skeleton" data-source="synthese" data-field="fonctionnalites" data-row="0">—</div></div>
+      <div class="card"><div class="lab">Évolutions en production · depuis oct. 2021</div><div class="big dash-skeleton" data-source="synthese" data-field="fonctionnalites" data-row="0">—</div></div>
       <div class="card"><div class="lab">Évolutions · 12 derniers mois</div><div class="big dash-skeleton" data-source="synthese" data-field="fonctionnalites_12_mois" data-row="0">—</div></div>
       <div class="card"><div class="lab">Évolutions faites avec Claude</div><div class="big dash-skeleton" data-source="synthese" data-field="fonctionnalites_claude" data-row="0">—</div></div>
       <div class="card"><div class="lab">Part Claude des évolutions · 3 derniers mois</div><div class="big dash-skeleton" data-source="synthese" data-field="part_claude_3_mois" data-row="0">—</div></div>
@@ -142,7 +136,7 @@
     </div>
     <section class="card" id="annuel-card">
       <h2>Toutes les mises en production, par année et par type</h2>
-      <p class="note">2021 commence le 14 octobre, 2026 s'arrête au 14 octobre.</p>
+      <p class="note">2021 commence le 14 octobre, 2026 s'arrête au 30 décembre.</p>
       <div class="scroll">
         <table id="table-annuel" data-source="annuel" data-row-key="annee">
           <thead><tr><th data-field="annee">Année</th><th class="n" data-field="fonctionnalites">Évolutions</th><th class="n" data-field="fonctionnalites_avec_claude">dont avec Claude</th><th class="n" data-field="correctifs">Correctifs</th><th class="n" data-field="technique">Technique</th><th class="n" data-field="non_classe">Non classé</th><th class="n" data-field="total">Total</th><th class="n" data-field="total_avec_claude">Total avec Claude</th></tr></thead>
@@ -155,17 +149,17 @@
   <div class="pane" id="nature" hidden>
     <section class="card" id="nature-table-card">
       <h2>Par nature</h2>
-      <p class="note">Chaque mise en production reçoit une seule nature, la plus spécifique (voir Méthode). Trié par volume sur cinq ans.</p>
+      <p class="note">Chaque mise en production reçoit une seule nature, la plus spécifique (voir Méthode). Trié par volume depuis octobre 2021.</p>
       <div class="scroll">
         <table class="axe-table" data-axe="nature" data-source="categories" data-row-key="axe,categorie">
-          <thead><tr><th data-field="categorie">Nature</th><th class="n" data-field="total">5 ans</th><th class="n" data-field="n_12_mois">12 derniers mois</th><th class="n" data-field="avec_claude">Avec Claude</th><th class="n" data-field="part_claude_12_mois">Part Claude · 12 mois</th></tr></thead>
+          <thead><tr><th data-field="categorie">Nature</th><th class="n" data-field="total">Depuis oct. 2021</th><th class="n" data-field="n_12_mois">12 derniers mois</th><th class="n" data-field="avec_claude">Avec Claude</th><th class="n" data-field="part_claude_12_mois">Part Claude · 12 mois</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
     </section>
     <section id="nature-multiples">
       <h2>Évolution trimestrielle par nature</h2>
-      <p class="note">Même échelle pour toutes les natures. En couleur, la part faite avec Claude. Le dernier trimestre est incomplet.</p>
+      <p class="note">Même échelle pour toutes les natures. En couleur, la part faite avec Claude.</p>
       <div class="legend"><span><span class="sw" style="background:var(--cds-chart-muted)"></span>Sans trace de Claude</span><span><span class="sw sw1"></span>Avec Claude</span></div>
       <div class="grid multiples" data-axe="nature" data-source="trimestriel"></div>
     </section>
@@ -177,7 +171,7 @@
       <p class="note">Qui voit le changement : usager, instructeur, administrateur de démarche, expert, super-admin, intégrateur API — ou seulement l'équipe technique.</p>
       <div class="scroll">
         <table class="axe-table" data-axe="public" data-source="categories" data-row-key="axe,categorie">
-          <thead><tr><th data-field="categorie">Public</th><th class="n" data-field="total">5 ans</th><th class="n" data-field="n_12_mois">12 derniers mois</th><th class="n" data-field="avec_claude">Avec Claude</th><th class="n" data-field="part_claude_12_mois">Part Claude · 12 mois</th></tr></thead>
+          <thead><tr><th data-field="categorie">Public</th><th class="n" data-field="total">Depuis oct. 2021</th><th class="n" data-field="n_12_mois">12 derniers mois</th><th class="n" data-field="avec_claude">Avec Claude</th><th class="n" data-field="part_claude_12_mois">Part Claude · 12 mois</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -214,7 +208,7 @@
   <div class="pane" id="methode" hidden>
     <section class="card method">
       <h2>Méthode</h2>
-      <p>Source : l'historique Git public du dépôt demarche-numerique/demarche.numerique.gouv.fr, branche main, du 14 octobre 2021 au 14 octobre 2026. Une ligne = une pull request fusionnée (ou un commit poussé directement sur main). « En production » = la première version datée (étiquettes AAAA-MM-JJ-NN utilisées pour les déploiements) qui contient la fusion.</p>
+      <p>Source : l'historique Git public du dépôt demarche-numerique/demarche.numerique.gouv.fr, branche main, du 14 octobre 2021 au 30 décembre 2026. Une ligne = une pull request fusionnée (ou un commit poussé directement sur main). « En production » = la première version datée (étiquettes AAAA-MM-JJ-NN utilisées pour les déploiements) qui contient la fusion.</p>
       <p>Tous les classements sont automatiques, par mots-clés sur le titre et la branche, complétés par les fichiers modifiés. Ils sont fiables en tendance, pas ligne à ligne. « Avec Claude » = au moins un commit porte « Co-Authored-By: Claude » ; c'est un minimum.</p>
       <h3>Nature (une seule par ligne, dans cet ordre de priorité)</h3>
       <dl>
@@ -275,7 +269,7 @@ dash.calc('annuel', {
 });
 dash.calc('categories', {
   title: 'Totaux par nature et par public',
-  description: 'Pour chaque catégorie : total sur cinq ans, total des 12 derniers mois, nombre avec Claude et part de Claude sur 12 mois.',
+  description: 'Pour chaque catégorie : total depuis octobre 2021, total des 12 derniers mois, nombre avec Claude et part de Claude sur 12 mois.',
   inputs: ['categories_mensuel'],
   fn: (categories_mensuel) => {
     const months = [...new Set(categories_mensuel.map(r => r.mois))].sort();
@@ -333,7 +327,7 @@ dash.calc('cumul', {
   const fmt = ((v) => new Intl.NumberFormat('fr-FR').format(v));
   const pct = ((v) => new Intl.NumberFormat('fr-FR', { style: 'percent', maximumFractionDigits: 0 }).format(v));
   const frMonth = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
-  const fail = (el) => { el.innerHTML = ''; const d = document.createElement('div'); d.className = 'fail'; d.append(document.createElement('i'), 'Failed to load'); el.append(d); };
+  const fail = (el) => { el.innerHTML = ''; const d = document.createElement('div'); d.className = 'fail'; d.append(document.createElement('i'), 'Données non chargées'); el.append(d); };
   document.querySelectorAll('.sw1').forEach(s => { s.style.background = window.FORM_COLORS[0]; });
 
   // Tabs
@@ -643,7 +637,7 @@ dash.calc('cumul', {
       const r = s.data[0];
       kpiEls.forEach(el => { const k = el.dataset.field; el.textContent = k === 'part_claude_3_mois' ? pct(r[k]) : fmt(r[k]); });
       const first = r.premier_mois_claude ? frMonth.format(new Date(r.premier_mois_claude + '-01T00:00:00Z')) : '—';
-      lede.textContent = `En cinq ans, ${fmt(r.fonctionnalites)} évolutions sont passées en production. Claude laisse sa première trace en ${first} ; sur les trois derniers mois, il figure dans ${pct(r.part_claude_3_mois)} des évolutions livrées.`;
+      lede.textContent = `Depuis octobre 2021, ${fmt(r.fonctionnalites)} évolutions sont passées en production. Claude laisse sa première trace en ${first} ; sur les trois derniers mois, il figure dans ${pct(r.part_claude_3_mois)} des évolutions livrées.`;
       [...kpiEls, lede].forEach(e => e.classList.remove('dash-skeleton'));
     } else {
       kpiEls.forEach(el => { el.textContent = '—'; }); lede.textContent = '—';
@@ -652,7 +646,7 @@ dash.calc('cumul', {
 
     const l = dash.data('mises_en_production');
     if (l.status === 'ok') { if (!listLoaded || listRows !== l.data) { listRows = l.data; fillSelects(); listLoaded = true; } drawList(); }
-    else { listRows = []; document.querySelector('#table-liste tbody').innerHTML = ''; document.getElementById('count').textContent = l.status === 'error' ? 'Failed to load' : ''; }
+    else { listRows = []; document.querySelector('#table-liste tbody').innerHTML = ''; document.getElementById('count').textContent = l.status === 'error' ? 'Données non chargées' : ''; }
 
     drawAll();
   });
@@ -663,6 +657,6 @@ dash.calc('cumul', {
 </script>
 
 </div>
-<footer class="site-foot">Données : historiques Git publics sur GitHub, lus le 14 octobre 2026. Méthode, scripts et fichiers CSV : <a href="https://github.com/emsnytech/ia-code-public">dépôt du projet</a>. Charte FORM 2026.</footer>
+<footer class="site-foot">Données : historiques Git publics sur GitHub, lus le 31 décembre 2026 (données arrêtées au 30 décembre). Méthode, scripts et fichiers CSV : <a href="https://github.com/emsnytech/ia-code-public">dépôt du projet</a>. Charte FORM 2026.</footer>
 </body>
 </html>

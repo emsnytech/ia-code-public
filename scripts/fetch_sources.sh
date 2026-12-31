@@ -10,8 +10,11 @@ print('\n'.join(m.REPOS))
 PY
 while read -r r; do
   d="sources/repos/${r//\//_}.git"
-  [ -d "$d" ] || git clone -q --bare --filter=blob:none --shallow-since=2024-06-01 "https://github.com/$r.git" "$d"
+  [ -d "$d" ] || git clone -q --bare --filter=blob:none --shallow-since=2024-06-01 "https://github.com/$r.git" "$d" || echo "INACCESSIBLE $r"
 done < build/repos.txt
+# un clone superficiel ne ramène pas toutes les étiquettes de version : les demander explicitement
+# (sans effet pour les dépôts suivis par branche ou par date de fusion : un échec y est sans conséquence)
+for d in sources/repos/*.git; do git -C "$d" fetch -q --filter=blob:none --shallow-since=2024-06-01 origin '+refs/tags/*:refs/tags/*' || echo "ÉTIQUETTES INCOMPLÈTES $d"; done
 # branches de production suivies en plus de la branche par défaut
 fetch() { git -C "sources/repos/$1.git" fetch -q --filter=blob:none --shallow-since=2024-06-01 origin "+refs/heads/$2:refs/heads/$2" || true; }
 fetch MTES-MCT_trackdechets master; fetch SocialGouv_code-du-travail-numerique master

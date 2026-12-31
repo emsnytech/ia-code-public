@@ -4,10 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>L'« IA Coding » dans les services publics numériques</title>
-<meta name="description" content="Deux ans de mises en production dans 35 dépôts publics de services numériques de l'État, et la place de Claude Code et des autres assistants IA.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Les mises en production depuis octobre 2024 dans 35 dépôts publics de services numériques de l'État, et la place de Claude Code et des autres assistants IA.">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="stylesheet" href="../assets/form26.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script>window.DASH_SOURCES = {"mensuel_services": "../data/services-publics/mensuel_services.csv", "services": "../data/services-publics/services.csv", "signaux": "../data/services-publics/signaux.csv", "changements_ia": "../data/services-publics/changements_ia.csv"};</script>
@@ -15,30 +13,24 @@
 </head>
 <body>
 <div id="dash-root">
-<nav class="site-nav"><a href="../">← Observatoire</a><a href="../demarche-numerique/">Démarche Numérique · 5 ans</a><a href="../services-publics/">Services publics · 2 ans</a></nav>
+<nav class="site-nav"><a href="../">← Observatoire</a><a href="../demarche-numerique/">Démarche Numérique · depuis 2021</a><a href="../services-publics/">Services publics · depuis 2024</a></nav>
 <style>
 .cx{
-  --f-font:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-font:Arial,Helvetica,"Liberation Sans",sans-serif;
   --f-ink:#1e2022;--f-muted:#5c6066;--f-paper:#fbf9f5;--f-surface:#ffffff;--f-line:#e2dfd7;
-  --f-c0:#b45309;--f-c1:#1d4ed8;--f-c2:#15803d;--f-c3:#0e7490;--f-c4:#6d28d9;--f-c5:#be185d;--f-c6:#4d7c0f;--f-c7:#78716c;
+  --f-c0:#0B5D52;--f-c1:#1d4ed8;--f-c2:#b45309;--f-c3:#0e7490;--f-c4:#6d28d9;--f-c5:#be185d;--f-c6:#4d7c0f;--f-c7:#78716c;
   --f-ok:#15803d;--f-bad:#b91c1c;--f-soft:#f3efe6;
   --color-fg:var(--f-ink);--color-fg-muted:var(--f-muted);--color-bg:var(--f-paper);--color-panel:var(--f-surface);--color-border-line:var(--f-line);
   --color-ok:var(--f-ok);--color-bad:var(--f-bad);
   --cds-chart-muted:#d6d1c6;--cds-chart-grid:var(--f-line);--cds-chart-axis:#a8a39a;--cds-chart-reference:var(--f-muted);
   --cds-text-secondary:var(--f-muted);--cds-surface-popover:var(--f-surface);--cds-border:var(--f-line);--cds-radius:10px;
-  background:var(--f-paper);color:var(--f-ink);font-family:var(--f-font);font-size:17px;line-height:1.55;
+  background:var(--f-paper);color:var(--f-ink);font-family:var(--f-font);font-size:16px;line-height:1.55;
   padding:var(--cds-pad-lg);border-radius:12px;
 }
-@media (prefers-color-scheme: dark){.cx{
-  --f-ink:#f3f4f6;--f-muted:#9ca3af;--f-paper:#18181b;--f-surface:#27272a;--f-line:#3f3f46;
-  --f-c0:#f59e0b;--f-c1:#60a5fa;--f-c2:#4ade80;--f-c3:#22d3ee;--f-c4:#a78bfa;--f-c5:#f472b6;--f-c6:#a3e635;--f-c7:#a8a29e;
-  --f-ok:#4ade80;--f-bad:#f87171;--f-soft:#3a2a12;
-  --cds-chart-muted:#52525b;--cds-chart-axis:#71717a;
-}}
-.cx h1,.cx h2,.cx h3{font-family:var(--f-font);font-weight:800;letter-spacing:-.01em}
-.cx h1{font-size:clamp(1.6rem,3.4vw,2.3rem);line-height:1.15}
-.cx .big{font-family:var(--f-font)!important;font-weight:800!important;color:var(--f-c0)}
-.cx a{color:var(--f-c1)}
+.cx h1,.cx h2,.cx h3{font-family:var(--f-font);font-weight:700;letter-spacing:-.01em}
+.cx h1{font-size:clamp(28px,4.4vw,44px)!important;line-height:1.15;font-weight:700!important}
+.cx .big{font-family:var(--f-font)!important;font-weight:700!important;color:var(--f-c0)}
+.cx a{color:var(--f-c0)}
 .cx .tabs button[aria-selected=true]{border-bottom-color:var(--f-c0)!important;font-weight:700}
 .cx .eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--f-c0);margin:0 0 .3rem}
 .cx{font-family:var(--f-font);display:flex;flex-direction:column;gap:var(--cds-gap-lg)}
@@ -62,7 +54,7 @@
 .cx .legend{display:flex;gap:var(--cds-gap-md);flex-wrap:wrap;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-bottom:var(--cds-gap-sm)}
 .cx .sw{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.35rem;vertical-align:-1px}
 .cx .swl{display:inline-block;width:.9rem;height:.18rem;border-radius:2px;margin-right:.35rem;vertical-align:3px}
-.cx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);display:none;white-space:nowrap;z-index:2}
+.cx .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);border-radius:var(--cds-radius);padding:var(--cds-pad-xs) var(--cds-pad-sm);font-size:var(--cds-font-size-caption);display:none;white-space:nowrap;z-index:2}
 .cx .tip .d{color:var(--cds-text-secondary)}
 .cx table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
 .cx th,.cx td{text-align:left;padding:var(--cds-pad-xs) var(--cds-pad-sm);border-bottom:1px solid var(--color-border-line);vertical-align:top}
@@ -74,7 +66,9 @@
 .cx .tools{display:flex;gap:var(--cds-gap-sm);flex-wrap:wrap;align-items:center;margin-bottom:var(--cds-gap-sm);font-size:var(--cds-font-size-caption)}
 .cx .tools input[type=search],.cx .tools select{padding:var(--cds-pad-xs) var(--cds-pad-sm);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);color:var(--color-fg);font:inherit}
 .cx .tools input[type=search]{flex:1;min-width:12rem}
-.cx a{color:inherit}
+.cx a{color:var(--f-c0)}
+.cx .tabs button{min-height:44px}
+.cx :focus-visible{outline:3px solid var(--f-c0);outline-offset:2px}
 .cx .fail{display:flex;align-items:center;justify-content:center;gap:.4rem;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);min-height:inherit}
 .cx .fail i{width:.375rem;height:.375rem;border-radius:50%;background:var(--color-bad);display:inline-block}
 .cx [data-dash-source-state=refreshing]{opacity:.5;transition:opacity var(--cds-dur-slow)}
@@ -122,6 +116,12 @@
       </section>
     </div>
 
+    <section class="card" id="regles-card">
+      <h2>Peu de traces ne veut pas dire peu d'IA : le cas de Docs</h2>
+      <p style="margin:8px 0 0">Docs (La Suite) ne compte que <b id="docs-claude">—</b> changements signés Claude sur <b id="docs-total">—</b>. Ce n'est pas une absence d'IA. Son guide de contribution l'accepte et demande de la déclarer dans la pull request, mais interdit depuis juillet 2026 de citer une IA comme co-auteur d'un commit : un humain doit répondre du code. L'équipe a aussi publié des instructions pour agents (AGENTS.md, septembre 2026) et sept compétences partagées (novembre 2026).</p>
+      <p class="note" style="margin:8px 0 0">Sources : <a href="https://github.com/suitenumerique/docs/blob/main/CONTRIBUTING.md">guide de contribution de Docs</a> ; <a href="https://oss.pm/blog/building-docs-with-ai/">« Building Docs with AI »</a>, Virgile Deville, 31 décembre 2026.</p>
+    </section>
+
     <section class="card" id="signaux-card">
       <h2>Quand les équipes ont outillé leur dépôt pour les agents IA</h2>
       <p class="note">Premier ajout, sur la branche principale, d'un fichier d'instructions pour agent ou d'une étape Claude dans l'intégration continue. Les fichiers repris tels quels du code amont (Element pour Tchap) sont exclus.</p>
@@ -137,7 +137,7 @@
   <div class="pane" id="activite" hidden>
     <section class="card" id="heatmap-card">
       <h2>Évolutions mises en production, par projet et par mois</h2>
-      <p class="note">Plus la case est foncée, plus le projet a livré ce mois-là : les lignes pleines sont les projets actifs. Le point orange indique la part faite avec Claude (plus il est gros, plus elle est forte). Trié par volume sur deux ans.</p>
+      <p class="note">Plus la case est foncée, plus le projet a livré ce mois-là : les lignes pleines sont les projets actifs. Le point vert indique la part faite avec Claude (plus il est gros, plus elle est forte). Trié par volume sur la période.</p>
       <div class="tools">
         <label for="hm-metric">Compter</label>
         <select id="hm-metric" aria-label="Mesure">
@@ -152,8 +152,8 @@
 
   <div class="pane" id="services" hidden>
     <section class="card" id="services-card">
-      <h2>Par service, sur deux ans</h2>
-      <p class="note">Changements mis en production du 14 octobre 2024 au 14 octobre 2026, hors robots (Dependabot, Renovate…). Trié par nombre de changements avec Claude.</p>
+      <h2>Par service, depuis octobre 2024</h2>
+      <p class="note">Changements mis en production du 14 octobre 2024 au 30 décembre 2026, hors robots (Dependabot, Renovate…). Trié par nombre de changements avec Claude.</p>
       <div class="scroll">
         <table id="table-services" data-source="par_service" data-row-key="service">
           <thead><tr>
@@ -192,16 +192,18 @@
   <div class="pane" id="methode" hidden>
     <section class="card method">
       <h2>Méthode</h2>
-      <p><b>Périmètre.</b> 35 dépôts GitHub publics de services numériques de l'État et d'opérateurs publics, choisis parmi les plus actifs (liste et liens dans le tableau ci-dessous). Période : du 14 octobre 2024 au 14 octobre 2026. Les sources sont l'historique Git public de chaque dépôt, lu le 14 octobre 2026.</p>
+      <p><b>Périmètre.</b> 35 dépôts GitHub publics de services numériques de l'État et d'opérateurs publics, choisis parmi les plus actifs (liste et liens dans le tableau ci-dessous). Période : du 14 octobre 2024 au 30 décembre 2026. Les sources sont l'historique Git public de chaque dépôt, lu le 31 décembre 2026.</p>
+      <p><b>Trois dépôts non relus.</b> Trackdéchets, Code du travail numérique et Aides jeunes n'ont pas pu être relus lors de ce relevé. Leurs données s'arrêtent au 14 octobre 2026 ; la colonne « Lu jusqu'au » le signale.</p>
       <p><b>Changement.</b> Une unité intégrée à la branche principale de développement : une pull request fusionnée, ou un commit « squashé » ou « rebasé ». Les changements faits uniquement par des robots (Dependabot, Renovate, GitHub Actions…) sont écartés. Pour Tchap, les synchronisations avec le code amont d'Element sont écartées.</p>
       <p><b>Mise en production.</b> Selon le fonctionnement de chaque dépôt : première version publiée (étiquette) qui contient le changement ; arrivée sur la branche de production quand il y en a une ; à défaut, date de fusion (déploiement continu).</p>
       <p><b>Évolution.</b> Classement automatique sur le titre (feat, ✨, « ajout », « ETQ »…). Indicatif.</p>
       <p><b>Trace de Claude.</b> Au moins un commit du changement porte « Co-Authored-By: Claude », « Generated with Claude Code », un lien claude.ai/code, ou a pour auteur l'application Claude. Les autres assistants sont repérés de la même façon : Copilot, Cursor, Codex, Gemini, Mistral, etc.</p>
+      <p><b>Des règles d'équipe qui effacent la trace.</b> Le guide de contribution de Docs interdit, depuis le 23 juillet 2026, de citer une IA comme co-auteur d'un commit ; celui de Fichiers a repris la règle le 8 décembre 2026. L'usage de l'IA doit y être déclaré dans la pull request, que l'historique Git ne contient pas. Leur faible nombre de traces ne mesure donc pas leur usage.</p>
       <p><b>Ce que la mesure ne voit pas.</b> Ces mentions sont ajoutées par défaut par Claude Code, mais chaque développeur peut les désactiver, et elles disparaissent quand on réécrit le message de commit. Un usage de Claude en conversation, en relecture ou par copier-coller ne laisse aucune trace. Les chiffres sont donc un <b>minimum</b>. Les fichiers d'instructions pour agents (CLAUDE.md, AGENTS.md…) sont un second indice, indépendant, d'un usage par l'équipe.</p>
       <h3>Dépôts étudiés</h3>
       <div class="scroll">
         <table id="table-depots" data-source="services" data-row-key="service">
-          <thead><tr><th data-field="service">Service</th><th data-field="groupe">Porteur</th><th data-field="depot">Dépôt</th><th data-field="mise_en_production">Mise en production retenue</th></tr></thead>
+          <thead><tr><th data-field="service">Service</th><th data-field="groupe">Porteur</th><th data-field="depot">Dépôt</th><th data-field="mise_en_production">Mise en production retenue</th><th data-field="lu_le">Lu jusqu'au</th></tr></thead>
           <tbody></tbody>
         </table>
       </div>
@@ -284,7 +286,7 @@ dash.calc('claude_mensuel', {
 });
 dash.calc('par_service', {
   title: 'Totaux par service',
-  description: 'Par dépôt : changements et évolutions sur deux ans, nombre avec Claude, part de Claude sur les six derniers mois, premier mois avec une trace, changements avec un autre assistant IA.',
+  description: 'Par dépôt : changements et évolutions sur la période, nombre avec Claude, part de Claude sur les six derniers mois, premier mois avec une trace, changements avec un autre assistant IA.',
   inputs: ['mensuel_services', 'services'],
   fn: (mensuel_services, services) => {
     const num = (v) => Number(v) || 0;
@@ -311,7 +313,7 @@ dash.calc('par_service', {
   const frMonth = new Intl.DateTimeFormat('fr-FR', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   const frShort = new Intl.DateTimeFormat('fr-FR', { month: 'short', year: 'numeric', timeZone: 'UTC' });
   const toDate = (m) => new Date(m + '-01T00:00:00Z');
-  const fail = (el) => { el.innerHTML = ''; const d = document.createElement('div'); d.className = 'fail'; d.append(document.createElement('i'), 'Failed to load'); el.append(d); };
+  const fail = (el) => { el.innerHTML = ''; const d = document.createElement('div'); d.className = 'fail'; d.append(document.createElement('i'), 'Données non chargées'); el.append(d); };
   document.querySelectorAll('.sw0').forEach(s => { s.style.background = window.FORM_COLORS[0]; });
   document.querySelectorAll('.sw1').forEach(s => { s.style.background = window.FORM_COLORS[1]; });
 
@@ -516,7 +518,8 @@ dash.calc('par_service', {
       if (/^https:\/\/github\.com\//.test(r.lien)) { a.href = r.lien; a.target = '_blank'; a.rel = 'noopener'; }
       td2.append(a);
       const td3 = document.createElement('td'); td3.textContent = r.mise_en_production;
-      tr.append(td0, td1, td2, td3); tb.append(tr);
+      const td4 = document.createElement('td'); td4.textContent = (r.lu_le || '').split('-').reverse().join('/');
+      tr.append(td0, td1, td2, td3, td4); tb.append(tr);
     }
   }
 
@@ -614,7 +617,10 @@ dash.calc('par_service', {
       document.getElementById('sub-produits').textContent = fmt(r.produits) + ' services, ' + fmt(r.changements) + ' changements mis en production';
       document.getElementById('sub-claude').textContent = 'soit ' + fmt(r.produits_claude) + ' services sur ' + fmt(r.produits);
       document.getElementById('sub-part').textContent = 'hors Démarche Numérique : ' + pct(r.part_recente_hors_dn);
-      lede.textContent = `Sur deux ans, ${fmt(r.depots_claude)} des ${fmt(r.depots)} dépôts étudiés portent au moins une trace de Claude, et ${fmt(r.depots_signal)} contiennent des fichiers d'instructions pour agents IA, dont ${fmt(r.depots_signal_depuis_juillet_2025)} ajoutés depuis juillet 2025. Le volume reste concentré : Démarche Numérique compte ${fmt(r.avec_claude_dn)} des ${fmt(r.avec_claude)} changements avec Claude.`;
+      lede.textContent = `Depuis octobre 2024, ${fmt(r.depots_claude)} des ${fmt(r.depots)} dépôts étudiés portent au moins une trace de Claude, et ${fmt(r.depots_signal)} contiennent des fichiers d'instructions pour agents IA, dont ${fmt(r.depots_signal_depuis_juillet_2025)} ajoutés depuis juillet 2025. Le volume reste concentré : Démarche Numérique compte ${fmt(r.avec_claude_dn)} des ${fmt(r.avec_claude)} changements avec Claude.`;
+      const docs = dash.data('mensuel_services').data.filter(x => x.service === 'Docs (La Suite)');
+      document.getElementById('docs-claude').textContent = fmt(d3.sum(docs, x => +x.avec_claude));
+      document.getElementById('docs-total').textContent = fmt(d3.sum(docs, x => +x.changements));
       [...big, lede].forEach(e => e.classList.remove('dash-skeleton'));
     } else {
       big.forEach(el => { el.textContent = '—'; }); lede.textContent = '—';
@@ -622,7 +628,7 @@ dash.calc('par_service', {
     }
     const ia = dash.data('changements_ia');
     if (ia.status === 'ok') { if (ia.data !== lastIa) { iaRows = ia.data; lastIa = ia.data; fillSelects(); } drawList(); }
-    else { iaRows = []; document.querySelector('#table-ia tbody').innerHTML = ''; document.getElementById('count').textContent = ia.status === 'error' ? 'Failed to load' : ''; }
+    else { iaRows = []; document.querySelector('#table-ia tbody').innerHTML = ''; document.getElementById('count').textContent = ia.status === 'error' ? 'Données non chargées' : ''; }
     draw();
   });
 
@@ -632,6 +638,6 @@ dash.calc('par_service', {
 </script>
 
 </div>
-<footer class="site-foot">Données : historiques Git publics sur GitHub, lus le 14 octobre 2026. Méthode, scripts et fichiers CSV : <a href="https://github.com/emsnytech/ia-code-public">dépôt du projet</a>. Charte FORM 2026.</footer>
+<footer class="site-foot">Données : historiques Git publics sur GitHub, lus le 31 décembre 2026 (données arrêtées au 30 décembre). Méthode, scripts et fichiers CSV : <a href="https://github.com/emsnytech/ia-code-public">dépôt du projet</a>. Charte FORM 2026.</footer>
 </body>
 </html>

@@ -1,5 +1,5 @@
 mois,fonctionnalites,fonctionnalites_avec_claude,correctifs,technique,non_classe,total,total_avec_claude
-2021-10,6,0,11,5,3,25,0
+2021-10,6,0,13,5,3,27,0
 2021-11,11,0,29,7,12,59,0
 2021-12,9,0,16,4,7,36,0
 2022-01,11,0,23,9,2,45,0
@@ -59,4 +59,6 @@ mois,fonctionnalites,fonctionnalites_avec_claude,correctifs,technique,non_classe
 2026-07,52,27,23,114,5,194,94
 2026-08,13,8,19,76,0,108,57
 2026-09,78,56,31,168,7,284,169
-2026-10,33,19,38,48,1,120,65
+2026-10,49,25,50,73,2,174,93
+2026-11,37,13,51,126,4,218,136
+2026-12,36,14,42,61,3,142,92

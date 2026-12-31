@@ -4,8 +4,8 @@ import subprocess, re, json, sys, os
 from concurrent.futures import ProcessPoolExecutor
 
 ROOT = os.environ.get('REPOS_DIR', 'sources/repos')
-SINCE = '2024-10-14'
-UNTIL = '2026-10-14'
+SINCE = os.environ.get('SINCE', '2024-10-14')
+UNTIL = os.environ.get('UNTIL', '2026-12-30')
 
 # repo -> (service, groupe, prod rule)
 REPOS = {
@@ -20,7 +20,8 @@ REPOS = {
  'suitenumerique/meet': ('Visio (La Suite)', 'DINUM', 'tags'),
  'suitenumerique/drive': ('Fichiers (La Suite)', 'DINUM', 'tags'),
  'suitenumerique/messages': ('Messagerie (La Suite)', 'DINUM', 'tags'),
- 'suitenumerique/people': ('Régie (La Suite)', 'DINUM', 'tags'),
+ # historique réécrit en novembre 2026 : les étiquettes antérieures ne sont plus dans la branche main, d'où la date de fusion
+ 'suitenumerique/people': ('Régie (La Suite)', 'DINUM', 'head'),
  'suitenumerique/conversations': ('Assistant IA (La Suite)', 'DINUM', 'tags'),
  'suitenumerique/calendars': ('Agenda (La Suite)', 'DINUM', 'head'),
  'suitenumerique/find': ('Recherche (La Suite)', 'DINUM', 'head'),
@@ -191,7 +192,7 @@ def analyse(full):
     sh = set(open(os.path.join(repo, 'shallow')).read().split()) if os.path.exists(os.path.join(repo, 'shallow')) else set()
     first = g(repo, 'log', '--first-parent', '--format=%H %cs', '--reverse', head).split('\n', 1)[0].split()
     shallow_root = first[1] if first and first[0] in sh else None
-    UP = re.compile(r"merge (element|elementx|tag|upstream|remote-tracking)|into tchap|element x v|elementx-ios", re.I)
+    UP = re.compile(r"merge (element|elementx|tag|upstream|remote-tracking)|into tchap|element x v|elementx-ios|update-element", re.I)
     ci = [f.split(':', 1)[1] for f in g(repo, 'grep', '-l', '-i', '-E', 'claude-code-action|anthropic_api_key', head, '--', '.github').split() if ':' in f]
     signals = (('Instructions Claude (CLAUDE.md, .claude/)', ['CLAUDE.md', ':(glob)**/CLAUDE.md', '.claude', ':(glob)**/.claude/**']),
                ('Instructions agents (AGENTS.md)', ['AGENTS.md', ':(glob)**/AGENTS.md']),
@@ -211,6 +212,9 @@ def analyse(full):
 
 if __name__ == '__main__':
     repos = sys.argv[1:] or list(REPOS)
+    absents = [r for r in repos if not os.path.isdir(os.path.join(ROOT, r.replace('/', '_') + '.git'))]
+    if absents: print('Dépôts inaccessibles, dernier relevé conservé :', ', '.join(absents))
+    repos = [r for r in repos if r not in absents]
     with ProcessPoolExecutor(6) as ex:
         res = list(ex.map(analyse, repos))
     json.dump(res, open('build/multi.json', 'w'), ensure_ascii=False)

@@ -34,5 +34,6 @@ for rec in log.split(SEP):
         num,branch,title,claude,ncommits,subjects=None,'',s,bool(re.search(r'co-authored-by:\s*claude|claude-session',b,re.I)),1,[s]
     r=rel.get(h)
     prs.append(dict(sha=h[:10],pr=num,branch=branch,title=title,merged=d,claude=claude,ncommits=ncommits,subjects=subjects[:40],release=r[0] if r else None,prod=r[1] if r else None))
+prs=[x for x in prs if x['merged']<=os.environ.get('UNTIL','2026-12-30')]
 json.dump(prs,open('build/prs.json','w'),ensure_ascii=False)
 print(len(prs),sum(1 for x in prs if x['pr']),sum(1 for x in prs if x['release']),sum(x['claude'] for x in prs))

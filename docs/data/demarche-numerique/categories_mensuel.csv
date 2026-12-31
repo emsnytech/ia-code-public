@@ -1,6 +1,7 @@
 mois,axe,categorie,n,n_avec_claude
+2021-10,nature,API & interopérabilité,1,0
 2021-10,nature,Contenus & libellés,1,0
-2021-10,nature,Correctif,8,0
+2021-10,nature,Correctif,9,0
 2021-10,nature,Design & ergonomie,3,0
 2021-10,nature,Dépendances,1,0
 2021-10,nature,Fonctionnalité,3,0
@@ -11,7 +12,7 @@ mois,axe,categorie,n,n_avec_claude
 2021-10,public,Expert,1,0
 2021-10,public,Instructeur,3,0
 2021-10,public,Super-admin & opérateurs,2,0
-2021-10,public,Transverse,3,0
+2021-10,public,Transverse,5,0
 2021-10,public,Usager,3,0
 2021-10,public,Équipe technique,9,0
 2021-11,nature,API & interopérabilité,6,0
@@ -1060,21 +1061,59 @@ mois,axe,categorie,n,n_avec_claude
 2026-09,public,Transverse,2,1
 2026-09,public,Usager,47,24
 2026-09,public,Équipe technique,108,58
-2026-10,nature,API & interopérabilité,22,6
+2026-10,nature,API & interopérabilité,35,15
 2026-10,nature,Accessibilité,2,0
 2026-10,nature,Contenus & libellés,5,2
-2026-10,nature,Correctif,24,20
-2026-10,nature,Design & ergonomie,9,5
-2026-10,nature,Dépendances,3,0
-2026-10,nature,Fonctionnalité,21,17
-2026-10,nature,Performance,4,1
-2026-10,nature,Sécurité,3,1
-2026-10,nature,Technique & maintenance,26,13
-2026-10,nature,Tests & qualité,1,0
-2026-10,public,API & intégrateurs,6,0
-2026-10,public,Administrateur,29,20
-2026-10,public,Expert,6,4
-2026-10,public,Instructeur,25,12
-2026-10,public,Super-admin & opérateurs,6,4
-2026-10,public,Usager,29,17
-2026-10,public,Équipe technique,19,8
+2026-10,nature,Correctif,32,26
+2026-10,nature,Design & ergonomie,13,9
+2026-10,nature,Dépendances,6,2
+2026-10,nature,Fonctionnalité,32,20
+2026-10,nature,Performance,9,1
+2026-10,nature,Sécurité,4,2
+2026-10,nature,Technique & maintenance,34,16
+2026-10,nature,Tests & qualité,2,0
+2026-10,public,API & intégrateurs,16,7
+2026-10,public,Administrateur,38,25
+2026-10,public,Expert,7,4
+2026-10,public,Instructeur,35,17
+2026-10,public,Super-admin & opérateurs,9,6
+2026-10,public,Usager,41,22
+2026-10,public,Équipe technique,28,12
+2026-11,nature,API & interopérabilité,30,12
+2026-11,nature,Accessibilité,6,2
+2026-11,nature,Contenus & libellés,5,3
+2026-11,nature,Correctif,28,20
+2026-11,nature,Design & ergonomie,4,2
+2026-11,nature,Dépendances,4,1
+2026-11,nature,Fonctionnalité,19,10
+2026-11,nature,Performance,4,0
+2026-11,nature,Sécurité,21,7
+2026-11,nature,Technique & maintenance,88,74
+2026-11,nature,Tests & qualité,9,5
+2026-11,public,API & intégrateurs,10,5
+2026-11,public,Administrateur,51,36
+2026-11,public,Expert,5,5
+2026-11,public,Instructeur,30,18
+2026-11,public,Super-admin & opérateurs,10,5
+2026-11,public,Transverse,2,1
+2026-11,public,Usager,57,30
+2026-11,public,Équipe technique,53,36
+2026-12,nature,API & interopérabilité,21,9
+2026-12,nature,Accessibilité,13,10
+2026-12,nature,Contenus & libellés,11,8
+2026-12,nature,Correctif,15,9
+2026-12,nature,Design & ergonomie,4,3
+2026-12,nature,Dépendances,3,0
+2026-12,nature,Fonctionnalité,15,8
+2026-12,nature,Performance,4,2
+2026-12,nature,Sécurité,7,1
+2026-12,nature,Technique & maintenance,43,37
+2026-12,nature,Tests & qualité,6,5
+2026-12,public,API & intégrateurs,7,6
+2026-12,public,Administrateur,31,20
+2026-12,public,Expert,1,1
+2026-12,public,Instructeur,20,15
+2026-12,public,Super-admin & opérateurs,7,3
+2026-12,public,Transverse,2,0
+2026-12,public,Usager,35,18
+2026-12,public,Équipe technique,39,29

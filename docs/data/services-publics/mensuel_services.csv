@@ -23,7 +23,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Démarche Numérique,DINUM,187,94,63,31,0,0,0,541,196
 2026-08,Démarche Numérique,DINUM,106,57,23,14,0,0,0,335,126
 2026-09,Démarche Numérique,DINUM,283,169,95,62,0,0,1,715,330
-2026-10,Démarche Numérique,DINUM,120,65,68,46,0,0,0,364,209
+2026-10,Démarche Numérique,DINUM,174,93,96,62,0,0,0,491,264
+2026-11,Démarche Numérique,DINUM,218,136,82,36,0,0,0,795,580
+2026-12,Démarche Numérique,DINUM,142,92,65,33,0,0,0,561,385
 2024-10,RDV Service Public,ANCT / beta.gouv,52,0,6,0,0,0,0,52,0
 2024-11,RDV Service Public,ANCT / beta.gouv,72,0,12,0,0,0,0,72,0
 2024-12,RDV Service Public,ANCT / beta.gouv,69,0,10,0,0,0,0,69,0
@@ -48,7 +50,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,RDV Service Public,ANCT / beta.gouv,44,0,10,0,0,0,0,44,0
 2026-08,RDV Service Public,ANCT / beta.gouv,70,0,13,0,0,0,0,70,0
 2026-09,RDV Service Public,ANCT / beta.gouv,116,0,24,0,0,0,0,116,0
-2026-10,RDV Service Public,ANCT / beta.gouv,50,0,3,0,0,0,0,50,0
+2026-10,RDV Service Public,ANCT / beta.gouv,91,1,10,0,0,0,0,91,1
+2026-11,RDV Service Public,ANCT / beta.gouv,63,3,13,0,0,0,0,63,3
+2026-12,RDV Service Public,ANCT / beta.gouv,77,8,10,2,0,0,0,77,8
 2024-10,Tchap (web),DINUM,14,0,8,0,0,0,0,29,0
 2024-11,Tchap (web),DINUM,4,0,1,0,0,0,0,6,0
 2024-12,Tchap (web),DINUM,1,0,0,0,0,0,0,1,0
@@ -58,8 +62,8 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2025-04,Tchap (web),DINUM,12,0,2,0,0,0,0,19,0
 2025-05,Tchap (web),DINUM,9,0,2,0,0,0,0,13,0
 2025-06,Tchap (web),DINUM,5,0,1,0,0,0,0,8,0
-2025-07,Tchap (web),DINUM,7,0,2,0,0,0,0,31,0
-2025-08,Tchap (web),DINUM,14,0,2,0,0,0,0,14,0
+2025-07,Tchap (web),DINUM,10,0,3,0,0,0,0,34,0
+2025-08,Tchap (web),DINUM,11,0,1,0,0,0,0,11,0
 2025-09,Tchap (web),DINUM,12,0,1,0,0,0,0,14,0
 2025-10,Tchap (web),DINUM,18,0,1,0,0,0,0,47,0
 2025-11,Tchap (web),DINUM,16,0,3,0,0,0,0,28,0
@@ -73,7 +77,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Tchap (web),DINUM,11,0,0,0,0,0,0,12,0
 2026-08,Tchap (web),DINUM,17,0,2,0,0,0,0,19,0
 2026-09,Tchap (web),DINUM,8,0,2,0,0,0,0,11,0
-2026-10,Tchap (web),DINUM,6,0,3,0,0,0,0,17,0
+2026-10,Tchap (web),DINUM,23,0,3,0,0,0,0,50,0
+2026-11,Tchap (web),DINUM,12,0,1,0,0,0,0,19,0
+2026-12,Tchap (web),DINUM,8,0,3,0,0,0,0,22,0
 2024-10,"Tchap (Android, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
 2024-11,"Tchap (Android, nouvelle app)",DINUM,1,0,0,0,0,0,0,11,0
 2024-12,"Tchap (Android, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
@@ -98,7 +104,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,"Tchap (Android, nouvelle app)",DINUM,36,0,4,0,0,0,0,36,0
 2026-08,"Tchap (Android, nouvelle app)",DINUM,12,0,0,0,0,0,0,12,0
 2026-09,"Tchap (Android, nouvelle app)",DINUM,17,0,2,0,0,0,0,17,0
-2026-10,"Tchap (Android, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
+2026-10,"Tchap (Android, nouvelle app)",DINUM,9,0,1,0,0,0,0,9,0
+2026-11,"Tchap (Android, nouvelle app)",DINUM,2,0,0,0,0,0,0,2,0
+2026-12,"Tchap (Android, nouvelle app)",DINUM,6,0,2,0,0,0,0,6,0
 2024-10,"Tchap (iOS, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
 2024-11,"Tchap (iOS, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
 2024-12,"Tchap (iOS, nouvelle app)",DINUM,11,0,1,0,0,0,0,13,0
@@ -123,7 +131,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,"Tchap (iOS, nouvelle app)",DINUM,17,0,1,0,0,0,0,17,0
 2026-08,"Tchap (iOS, nouvelle app)",DINUM,13,0,4,0,0,0,0,13,0
 2026-09,"Tchap (iOS, nouvelle app)",DINUM,7,0,0,0,0,0,0,7,0
-2026-10,"Tchap (iOS, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
+2026-10,"Tchap (iOS, nouvelle app)",DINUM,6,0,2,0,0,0,0,6,0
+2026-11,"Tchap (iOS, nouvelle app)",DINUM,0,0,0,0,0,0,0,0,0
+2026-12,"Tchap (iOS, nouvelle app)",DINUM,31,0,5,0,0,0,0,31,0
 2024-10,"Tchap (Android, historique)",DINUM,2,0,0,0,0,0,0,5,0
 2024-11,"Tchap (Android, historique)",DINUM,5,0,0,0,0,0,0,18,0
 2024-12,"Tchap (Android, historique)",DINUM,1,0,0,0,0,0,0,4,0
@@ -149,6 +159,8 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-08,"Tchap (Android, historique)",DINUM,2,0,0,0,0,0,0,2,0
 2026-09,"Tchap (Android, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2026-10,"Tchap (Android, historique)",DINUM,0,0,0,0,0,0,0,0,0
+2026-11,"Tchap (Android, historique)",DINUM,0,0,0,0,0,0,0,0,0
+2026-12,"Tchap (Android, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2024-10,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2024-11,"Tchap (iOS, historique)",DINUM,13,0,2,0,0,0,0,14,0
 2024-12,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
@@ -174,10 +186,12 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-08,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2026-09,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2026-10,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
+2026-11,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
+2026-12,"Tchap (iOS, historique)",DINUM,0,0,0,0,0,0,0,0,0
 2024-10,Docs (La Suite),DINUM,44,0,11,0,0,0,0,44,0
 2024-11,Docs (La Suite),DINUM,48,0,11,0,0,0,0,48,0
-2024-12,Docs (La Suite),DINUM,59,0,12,0,0,0,0,59,0
-2025-01,Docs (La Suite),DINUM,124,0,56,0,0,0,0,124,0
+2024-12,Docs (La Suite),DINUM,62,0,12,0,0,0,0,62,0
+2025-01,Docs (La Suite),DINUM,121,0,56,0,0,0,0,121,0
 2025-02,Docs (La Suite),DINUM,26,0,9,0,0,0,0,26,0
 2025-03,Docs (La Suite),DINUM,154,0,37,0,0,0,0,154,0
 2025-04,Docs (La Suite),DINUM,29,0,3,0,0,0,0,29,0
@@ -186,19 +200,21 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2025-07,Docs (La Suite),DINUM,151,0,44,0,0,0,0,151,0
 2025-08,Docs (La Suite),DINUM,37,0,13,0,0,0,0,37,0
 2025-09,Docs (La Suite),DINUM,92,0,18,0,0,0,0,92,0
-2025-10,Docs (La Suite),DINUM,86,0,34,0,0,0,0,86,0
-2025-11,Docs (La Suite),DINUM,67,0,23,0,0,0,0,67,0
+2025-10,Docs (La Suite),DINUM,91,0,35,0,0,0,0,91,0
+2025-11,Docs (La Suite),DINUM,62,0,22,0,0,0,0,62,0
 2025-12,Docs (La Suite),DINUM,89,0,39,0,0,0,0,89,0
 2026-01,Docs (La Suite),DINUM,86,0,22,0,0,0,0,86,0
 2026-02,Docs (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2026-03,Docs (La Suite),DINUM,200,0,74,0,0,0,0,200,0
-2026-04,Docs (La Suite),DINUM,36,0,10,0,0,0,0,36,0
-2026-05,Docs (La Suite),DINUM,85,0,15,0,0,0,0,85,0
+2026-04,Docs (La Suite),DINUM,94,0,23,0,0,0,0,94,0
+2026-05,Docs (La Suite),DINUM,27,0,2,0,0,0,0,27,0
 2026-06,Docs (La Suite),DINUM,113,0,31,0,0,0,0,113,0
 2026-07,Docs (La Suite),DINUM,56,0,16,0,0,0,0,56,0
 2026-08,Docs (La Suite),DINUM,58,1,16,0,0,0,0,58,1
 2026-09,Docs (La Suite),DINUM,76,0,18,0,0,0,0,76,0
-2026-10,Docs (La Suite),DINUM,180,0,51,0,0,0,0,180,0
+2026-10,Docs (La Suite),DINUM,264,1,76,0,0,0,0,264,1
+2026-11,Docs (La Suite),DINUM,133,0,26,0,0,0,1,133,0
+2026-12,Docs (La Suite),DINUM,88,0,23,0,0,0,0,88,0
 2024-10,Visio (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Visio (La Suite),DINUM,93,0,36,0,0,0,0,93,0
 2024-12,Visio (La Suite),DINUM,96,0,19,0,0,0,0,98,0
@@ -218,12 +234,14 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-02,Visio (La Suite),DINUM,53,0,9,0,0,0,0,53,0
 2026-03,Visio (La Suite),DINUM,152,0,48,0,0,0,0,152,0
 2026-04,Visio (La Suite),DINUM,44,0,9,0,0,0,0,44,0
-2026-05,Visio (La Suite),DINUM,55,0,12,0,0,0,0,55,0
-2026-06,Visio (La Suite),DINUM,130,0,37,0,0,0,0,130,0
+2026-05,Visio (La Suite),DINUM,121,0,33,0,0,0,0,121,0
+2026-06,Visio (La Suite),DINUM,64,0,16,0,0,0,0,64,0
 2026-07,Visio (La Suite),DINUM,94,2,28,1,0,0,0,94,2
 2026-08,Visio (La Suite),DINUM,195,0,38,0,0,0,0,195,0
 2026-09,Visio (La Suite),DINUM,118,1,23,1,0,0,0,118,1
-2026-10,Visio (La Suite),DINUM,67,0,10,0,0,0,0,67,0
+2026-10,Visio (La Suite),DINUM,105,1,21,0,0,0,0,105,1
+2026-11,Visio (La Suite),DINUM,133,0,56,0,0,0,0,133,0
+2026-12,Visio (La Suite),DINUM,97,19,18,4,0,0,0,97,19
 2024-10,Fichiers (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Fichiers (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-12,Fichiers (La Suite),DINUM,0,0,0,0,0,0,0,0,0
@@ -248,7 +266,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Fichiers (La Suite),DINUM,60,0,22,0,0,0,0,60,0
 2026-08,Fichiers (La Suite),DINUM,82,0,26,0,0,0,0,82,0
 2026-09,Fichiers (La Suite),DINUM,53,0,16,0,0,0,0,53,0
-2026-10,Fichiers (La Suite),DINUM,55,0,17,0,0,0,0,55,0
+2026-10,Fichiers (La Suite),DINUM,93,1,29,0,0,0,0,93,1
+2026-11,Fichiers (La Suite),DINUM,136,12,50,2,0,0,7,136,12
+2026-12,Fichiers (La Suite),DINUM,96,3,20,0,0,0,0,96,3
 2024-10,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-12,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
@@ -274,31 +294,35 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-08,Messagerie (La Suite),DINUM,6,0,3,0,0,0,0,6,0
 2026-09,Messagerie (La Suite),DINUM,51,0,14,0,0,0,0,51,0
 2026-10,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2024-10,Régie (La Suite),DINUM,14,0,4,0,0,0,0,14,0
-2024-11,Régie (La Suite),DINUM,78,0,19,0,0,0,0,78,0
-2024-12,Régie (La Suite),DINUM,37,0,9,0,0,0,0,37,0
-2025-01,Régie (La Suite),DINUM,42,0,12,0,0,0,0,42,0
-2025-02,Régie (La Suite),DINUM,58,0,30,0,0,0,0,58,0
-2025-03,Régie (La Suite),DINUM,77,0,21,0,0,0,0,77,0
-2025-04,Régie (La Suite),DINUM,39,0,11,0,0,0,0,39,0
-2025-05,Régie (La Suite),DINUM,17,0,3,0,0,0,0,17,0
-2025-06,Régie (La Suite),DINUM,55,0,12,0,0,0,0,55,0
-2025-07,Régie (La Suite),DINUM,8,0,1,0,0,0,0,8,0
-2025-08,Régie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2025-09,Régie (La Suite),DINUM,23,0,7,0,0,0,0,23,0
-2025-10,Régie (La Suite),DINUM,10,0,3,0,0,0,0,10,0
-2025-11,Régie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2025-12,Régie (La Suite),DINUM,17,0,7,0,0,0,0,17,0
-2026-01,Régie (La Suite),DINUM,20,0,6,0,0,0,0,20,0
-2026-02,Régie (La Suite),DINUM,22,0,9,0,0,0,0,22,0
-2026-03,Régie (La Suite),DINUM,20,1,5,0,0,0,0,20,1
+2026-11,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-12,Messagerie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2024-10,Régie (La Suite),DINUM,31,0,5,0,0,0,0,31,0
+2024-11,Régie (La Suite),DINUM,61,0,18,0,0,0,0,61,0
+2024-12,Régie (La Suite),DINUM,43,0,9,0,0,0,0,43,0
+2025-01,Régie (La Suite),DINUM,38,0,12,0,0,0,0,38,0
+2025-02,Régie (La Suite),DINUM,65,0,31,0,0,0,0,65,0
+2025-03,Régie (La Suite),DINUM,92,0,27,0,0,0,0,92,0
+2025-04,Régie (La Suite),DINUM,30,0,6,0,0,0,0,30,0
+2025-05,Régie (La Suite),DINUM,32,0,8,0,0,0,0,32,0
+2025-06,Régie (La Suite),DINUM,25,0,5,0,0,0,0,25,0
+2025-07,Régie (La Suite),DINUM,11,0,1,0,0,0,0,11,0
+2025-08,Régie (La Suite),DINUM,7,0,0,0,0,0,0,7,0
+2025-09,Régie (La Suite),DINUM,16,0,8,0,0,0,0,16,0
+2025-10,Régie (La Suite),DINUM,7,0,2,0,0,0,0,7,0
+2025-11,Régie (La Suite),DINUM,14,0,5,0,0,0,0,14,0
+2025-12,Régie (La Suite),DINUM,3,0,2,0,0,0,0,3,0
+2026-01,Régie (La Suite),DINUM,25,0,7,0,0,0,0,25,0
+2026-02,Régie (La Suite),DINUM,19,0,8,0,0,0,0,19,0
+2026-03,Régie (La Suite),DINUM,18,1,5,0,0,0,0,18,1
 2026-04,Régie (La Suite),DINUM,19,0,5,0,0,0,0,19,0
-2026-05,Régie (La Suite),DINUM,5,0,0,0,0,0,0,5,0
-2026-06,Régie (La Suite),DINUM,9,0,3,0,0,0,0,9,0
+2026-05,Régie (La Suite),DINUM,7,0,0,0,0,0,0,7,0
+2026-06,Régie (La Suite),DINUM,7,0,3,0,0,0,0,7,0
 2026-07,Régie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2026-08,Régie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2026-09,Régie (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-08,Régie (La Suite),DINUM,4,0,0,0,0,0,0,4,0
+2026-09,Régie (La Suite),DINUM,1,0,0,0,0,0,0,1,0
 2026-10,Régie (La Suite),DINUM,17,0,1,0,0,0,0,17,0
+2026-11,Régie (La Suite),DINUM,36,0,5,0,0,0,0,36,0
+2026-12,Régie (La Suite),DINUM,12,0,1,0,0,0,0,12,0
 2024-10,Assistant IA (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Assistant IA (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-12,Assistant IA (La Suite),DINUM,0,0,0,0,0,0,0,0,0
@@ -323,7 +347,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Assistant IA (La Suite),DINUM,27,0,10,0,0,0,0,27,0
 2026-08,Assistant IA (La Suite),DINUM,12,0,5,0,0,0,0,12,0
 2026-09,Assistant IA (La Suite),DINUM,40,0,7,0,0,0,0,40,0
-2026-10,Assistant IA (La Suite),DINUM,19,0,5,0,0,0,0,19,0
+2026-10,Assistant IA (La Suite),DINUM,60,0,15,0,0,0,0,60,0
+2026-11,Assistant IA (La Suite),DINUM,83,0,20,0,0,0,0,83,0
+2026-12,Assistant IA (La Suite),DINUM,40,0,5,0,0,0,0,40,0
 2024-10,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-12,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
@@ -348,7 +374,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2026-08,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2026-09,Agenda (La Suite),DINUM,3,0,0,0,0,0,0,3,0
-2026-10,Agenda (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-10,Agenda (La Suite),DINUM,8,0,2,0,0,0,0,8,0
+2026-11,Agenda (La Suite),DINUM,45,0,15,0,0,0,0,45,0
+2026-12,Agenda (La Suite),DINUM,52,0,8,0,0,0,0,52,0
 2024-10,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-11,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2024-12,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
@@ -373,7 +401,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Recherche (La Suite),DINUM,2,0,0,0,0,0,0,2,0
 2026-08,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2026-09,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2026-10,Recherche (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-10,Recherche (La Suite),DINUM,12,1,1,0,0,0,0,12,1
+2026-11,Recherche (La Suite),DINUM,40,0,5,0,0,0,0,40,0
+2026-12,Recherche (La Suite),DINUM,6,0,0,0,0,0,0,6,0
 2024-10,Projets (La Suite),DINUM,20,0,5,0,0,0,0,20,0
 2024-11,Projets (La Suite),DINUM,19,0,3,0,0,0,0,19,0
 2024-12,Projets (La Suite),DINUM,2,0,0,0,0,0,0,2,0
@@ -391,14 +421,16 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2025-12,Projets (La Suite),DINUM,1,0,1,0,0,0,0,1,0
 2026-01,Projets (La Suite),DINUM,10,0,1,0,0,0,0,10,0
 2026-02,Projets (La Suite),DINUM,27,0,15,0,0,0,0,27,0
-2026-03,Projets (La Suite),DINUM,20,0,8,0,0,0,0,20,0
-2026-04,Projets (La Suite),DINUM,15,0,2,0,0,0,0,15,0
-2026-05,Projets (La Suite),DINUM,5,0,0,0,0,0,0,5,0
-2026-06,Projets (La Suite),DINUM,1,0,0,0,0,0,0,1,0
-2026-07,Projets (La Suite),DINUM,7,0,2,0,0,0,0,7,0
+2026-03,Projets (La Suite),DINUM,26,0,9,0,0,0,0,26,0
+2026-04,Projets (La Suite),DINUM,6,0,2,0,0,0,0,6,0
+2026-05,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-06,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-07,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
 2026-08,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
-2026-09,Projets (La Suite),DINUM,5,0,1,0,0,0,0,5,0
-2026-10,Projets (La Suite),DINUM,4,0,0,0,0,0,0,4,0
+2026-09,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-10,Projets (La Suite),DINUM,0,0,0,0,0,0,0,0,0
+2026-11,Projets (La Suite),DINUM,12,0,2,0,0,0,0,12,0
+2026-12,Projets (La Suite),DINUM,6,0,1,0,0,0,0,6,0
 2024-10,data.gouv.fr (moteur udata),DINUM,9,0,3,0,0,0,0,9,0
 2024-11,data.gouv.fr (moteur udata),DINUM,47,0,10,0,0,0,0,47,0
 2024-12,data.gouv.fr (moteur udata),DINUM,25,0,6,0,0,0,0,25,0
@@ -423,7 +455,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,data.gouv.fr (moteur udata),DINUM,31,0,5,0,0,0,0,31,0
 2026-08,data.gouv.fr (moteur udata),DINUM,30,0,8,0,0,0,0,30,0
 2026-09,data.gouv.fr (moteur udata),DINUM,51,0,4,0,0,0,0,51,0
-2026-10,data.gouv.fr (moteur udata),DINUM,29,0,8,0,0,0,0,29,0
+2026-10,data.gouv.fr (moteur udata),DINUM,68,0,22,0,0,1,0,68,0
+2026-11,data.gouv.fr (moteur udata),DINUM,68,0,19,0,0,0,0,68,0
+2026-12,data.gouv.fr (moteur udata),DINUM,50,0,20,0,0,0,0,50,0
 2024-10,data.gouv.fr (nouveau site),DINUM,42,0,16,0,0,0,0,65,0
 2024-11,data.gouv.fr (nouveau site),DINUM,141,0,48,0,0,0,0,182,0
 2024-12,data.gouv.fr (nouveau site),DINUM,34,0,16,0,0,0,0,34,0
@@ -448,7 +482,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,data.gouv.fr (nouveau site),DINUM,19,0,12,0,0,0,0,19,0
 2026-08,data.gouv.fr (nouveau site),DINUM,33,0,11,0,0,0,0,33,0
 2026-09,data.gouv.fr (nouveau site),DINUM,35,1,15,0,0,0,0,35,1
-2026-10,data.gouv.fr (nouveau site),DINUM,18,0,8,0,0,0,0,18,0
+2026-10,data.gouv.fr (nouveau site),DINUM,55,0,18,0,0,0,0,55,0
+2026-11,data.gouv.fr (nouveau site),DINUM,48,0,20,0,0,0,0,48,0
+2026-12,data.gouv.fr (nouveau site),DINUM,51,0,29,0,0,0,0,51,0
 2024-10,Annuaire des Entreprises,DINUM,42,0,7,0,0,0,0,42,0
 2024-11,Annuaire des Entreprises,DINUM,62,0,11,0,0,0,0,63,0
 2024-12,Annuaire des Entreprises,DINUM,54,0,8,0,0,0,0,54,0
@@ -473,9 +509,11 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Annuaire des Entreprises,DINUM,27,0,16,0,0,0,0,27,0
 2026-08,Annuaire des Entreprises,DINUM,20,0,7,0,0,0,0,20,0
 2026-09,Annuaire des Entreprises,DINUM,19,0,11,0,0,0,0,19,0
-2026-10,Annuaire des Entreprises,DINUM,13,0,5,0,0,0,0,13,0
+2026-10,Annuaire des Entreprises,DINUM,36,0,18,0,0,0,0,36,0
+2026-11,Annuaire des Entreprises,DINUM,35,0,21,0,0,0,0,35,0
+2026-12,Annuaire des Entreprises,DINUM,42,0,13,0,0,0,0,42,0
 2024-10,ProConnect,DINUM,0,0,0,0,0,0,0,0,0
-2024-11,ProConnect,DINUM,88,0,34,0,0,0,0,108,0
+2024-11,ProConnect,DINUM,87,0,34,0,0,0,0,104,0
 2024-12,ProConnect,DINUM,6,0,2,0,0,0,0,17,0
 2025-01,ProConnect,DINUM,42,0,7,0,0,0,0,70,0
 2025-02,ProConnect,DINUM,35,0,6,0,0,0,0,73,0
@@ -498,7 +536,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,ProConnect,DINUM,30,0,4,0,1,0,0,32,0
 2026-08,ProConnect,DINUM,12,0,4,0,0,0,0,15,0
 2026-09,ProConnect,DINUM,52,0,6,0,0,0,0,59,0
-2026-10,ProConnect,DINUM,29,0,3,0,0,0,0,30,0
+2026-10,ProConnect,DINUM,102,0,21,0,1,0,0,103,0
+2026-11,ProConnect,DINUM,60,0,14,0,0,0,0,64,0
+2026-12,ProConnect,DINUM,53,1,12,0,0,0,0,58,1
 2024-10,FranceConnect,DINUM,0,0,0,0,0,0,0,0,0
 2024-11,FranceConnect,DINUM,2,0,0,0,0,0,0,2,0
 2024-12,FranceConnect,DINUM,0,0,0,0,0,0,0,0,0
@@ -523,32 +563,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,FranceConnect,DINUM,1,0,0,0,0,0,0,1,0
 2026-08,FranceConnect,DINUM,1,0,0,0,0,0,0,1,0
 2026-09,FranceConnect,DINUM,0,0,0,0,0,0,0,0,0
-2026-10,FranceConnect,DINUM,1,0,0,0,0,0,0,1,0
-2024-10,Trackdéchets,Ministère de la Transition écologique,53,0,13,0,0,0,0,81,0
-2024-11,Trackdéchets,Ministère de la Transition écologique,57,0,15,0,0,0,0,76,0
-2024-12,Trackdéchets,Ministère de la Transition écologique,61,0,15,0,0,0,0,87,0
-2025-01,Trackdéchets,Ministère de la Transition écologique,63,0,13,0,0,0,0,90,0
-2025-02,Trackdéchets,Ministère de la Transition écologique,53,0,11,0,0,0,0,82,0
-2025-03,Trackdéchets,Ministère de la Transition écologique,51,0,9,0,0,0,0,135,0
-2025-04,Trackdéchets,Ministère de la Transition écologique,58,0,12,0,0,0,0,81,0
-2025-05,Trackdéchets,Ministère de la Transition écologique,51,0,4,0,0,0,0,73,0
-2025-06,Trackdéchets,Ministère de la Transition écologique,41,0,6,0,0,0,0,56,0
-2025-07,Trackdéchets,Ministère de la Transition écologique,79,0,12,0,0,0,0,120,0
-2025-08,Trackdéchets,Ministère de la Transition écologique,39,0,6,0,0,0,0,55,0
-2025-09,Trackdéchets,Ministère de la Transition écologique,62,0,14,0,0,0,0,72,0
-2025-10,Trackdéchets,Ministère de la Transition écologique,28,0,4,0,0,0,0,35,0
-2025-11,Trackdéchets,Ministère de la Transition écologique,25,0,6,0,0,0,0,36,0
-2025-12,Trackdéchets,Ministère de la Transition écologique,64,0,14,0,0,0,0,112,0
-2026-01,Trackdéchets,Ministère de la Transition écologique,33,0,6,0,0,0,0,47,0
-2026-02,Trackdéchets,Ministère de la Transition écologique,34,0,9,0,0,0,0,34,0
-2026-03,Trackdéchets,Ministère de la Transition écologique,27,0,11,0,0,0,0,39,0
-2026-04,Trackdéchets,Ministère de la Transition écologique,17,0,3,0,0,0,0,25,0
-2026-05,Trackdéchets,Ministère de la Transition écologique,20,0,7,0,1,0,0,56,0
-2026-06,Trackdéchets,Ministère de la Transition écologique,12,0,0,0,0,0,0,36,0
-2026-07,Trackdéchets,Ministère de la Transition écologique,38,0,16,0,1,0,0,93,0
-2026-08,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
-2026-09,Trackdéchets,Ministère de la Transition écologique,16,0,1,0,0,0,0,32,0
-2026-10,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
+2026-10,FranceConnect,DINUM,2,0,0,0,0,0,0,2,0
+2026-11,FranceConnect,DINUM,1,0,0,0,0,0,0,1,0
+2026-12,FranceConnect,DINUM,0,0,0,0,0,0,0,0,0
 2024-10,CarbuRe,Ministère de la Transition écologique,5,0,0,0,0,0,0,47,0
 2024-11,CarbuRe,Ministère de la Transition écologique,20,0,0,0,0,0,0,43,0
 2024-12,CarbuRe,Ministère de la Transition écologique,16,0,0,0,0,0,0,54,0
@@ -573,32 +590,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,CarbuRe,Ministère de la Transition écologique,31,0,0,0,0,3,0,113,0
 2026-08,CarbuRe,Ministère de la Transition écologique,27,0,1,0,0,3,0,214,0
 2026-09,CarbuRe,Ministère de la Transition écologique,38,0,0,0,0,0,0,251,0
-2026-10,CarbuRe,Ministère de la Transition écologique,20,0,1,0,0,0,0,84,0
-2024-10,Code du travail numérique,Ministère du Travail,26,0,10,0,0,0,2,26,0
-2024-11,Code du travail numérique,Ministère du Travail,36,0,12,0,0,0,3,36,0
-2024-12,Code du travail numérique,Ministère du Travail,29,0,5,0,0,0,1,29,0
-2025-01,Code du travail numérique,Ministère du Travail,23,0,1,0,0,0,0,23,0
-2025-02,Code du travail numérique,Ministère du Travail,20,0,4,0,0,0,0,22,0
-2025-03,Code du travail numérique,Ministère du Travail,14,0,4,0,0,0,0,14,0
-2025-04,Code du travail numérique,Ministère du Travail,14,0,5,0,1,0,0,14,0
-2025-05,Code du travail numérique,Ministère du Travail,14,0,7,0,0,0,0,14,0
-2025-06,Code du travail numérique,Ministère du Travail,16,0,3,0,0,0,0,16,0
-2025-07,Code du travail numérique,Ministère du Travail,26,0,6,0,0,0,0,26,0
-2025-08,Code du travail numérique,Ministère du Travail,18,0,3,0,0,0,0,18,0
-2025-09,Code du travail numérique,Ministère du Travail,37,0,7,0,0,0,0,37,0
-2025-10,Code du travail numérique,Ministère du Travail,38,0,5,0,0,0,0,38,0
-2025-11,Code du travail numérique,Ministère du Travail,19,0,10,0,0,0,0,19,0
-2025-12,Code du travail numérique,Ministère du Travail,55,0,7,0,0,0,0,55,0
-2026-01,Code du travail numérique,Ministère du Travail,34,0,12,0,1,0,0,34,0
-2026-02,Code du travail numérique,Ministère du Travail,30,0,9,0,0,0,0,30,0
-2026-03,Code du travail numérique,Ministère du Travail,33,0,11,0,0,0,0,33,0
-2026-04,Code du travail numérique,Ministère du Travail,35,3,11,1,0,0,0,35,3
-2026-05,Code du travail numérique,Ministère du Travail,18,0,3,0,0,0,0,18,0
-2026-06,Code du travail numérique,Ministère du Travail,34,2,4,0,0,0,0,34,2
-2026-07,Code du travail numérique,Ministère du Travail,33,2,9,1,0,0,0,33,2
-2026-08,Code du travail numérique,Ministère du Travail,10,0,4,0,0,0,0,10,0
-2026-09,Code du travail numérique,Ministère du Travail,16,1,9,1,0,0,0,16,1
-2026-10,Code du travail numérique,Ministère du Travail,8,0,4,0,0,0,0,8,0
+2026-10,CarbuRe,Ministère de la Transition écologique,30,0,2,0,0,0,0,109,0
+2026-11,CarbuRe,Ministère de la Transition écologique,18,0,0,0,0,0,0,83,0
+2026-12,CarbuRe,Ministère de la Transition écologique,53,0,1,0,0,0,0,338,0
 2024-10,Mon-entreprise (Urssaf),Urssaf,54,0,22,0,0,0,0,54,0
 2024-11,Mon-entreprise (Urssaf),Urssaf,32,0,14,0,0,0,0,32,0
 2024-12,Mon-entreprise (Urssaf),Urssaf,64,0,16,0,0,0,0,64,0
@@ -623,7 +617,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Mon-entreprise (Urssaf),Urssaf,133,0,33,0,0,0,0,133,0
 2026-08,Mon-entreprise (Urssaf),Urssaf,71,0,9,0,0,0,0,71,0
 2026-09,Mon-entreprise (Urssaf),Urssaf,239,0,48,0,0,0,0,239,0
-2026-10,Mon-entreprise (Urssaf),Urssaf,58,0,4,0,0,0,0,58,0
+2026-10,Mon-entreprise (Urssaf),Urssaf,75,0,8,0,0,0,0,75,0
+2026-11,Mon-entreprise (Urssaf),Urssaf,121,1,10,0,0,0,0,121,1
+2026-12,Mon-entreprise (Urssaf),Urssaf,89,0,19,0,0,0,0,89,0
 2024-10,pass Culture,Ministère de la Culture,243,0,88,0,0,0,0,243,0
 2024-11,pass Culture,Ministère de la Culture,347,0,150,0,0,0,0,347,0
 2024-12,pass Culture,Ministère de la Culture,309,0,122,0,0,0,0,309,0
@@ -648,7 +644,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,pass Culture,Ministère de la Culture,275,0,128,0,0,0,0,275,0
 2026-08,pass Culture,Ministère de la Culture,221,0,106,0,0,0,0,221,0
 2026-09,pass Culture,Ministère de la Culture,330,0,134,0,0,0,0,330,0
-2026-10,pass Culture,Ministère de la Culture,155,0,81,0,0,0,0,155,0
+2026-10,pass Culture,Ministère de la Culture,279,0,136,0,0,0,0,279,0
+2026-11,pass Culture,Ministère de la Culture,320,0,121,0,1,0,0,320,0
+2026-12,pass Culture,Ministère de la Culture,263,0,104,0,17,0,0,263,0
 2024-10,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,122,0,20,0,0,0,0,122,0
 2024-11,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,170,0,30,0,0,0,0,170,0
 2024-12,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,131,0,19,0,0,0,0,131,0
@@ -673,7 +671,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,200,0,49,0,0,1,0,200,0
 2026-08,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,159,0,51,0,0,0,0,159,0
 2026-09,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,352,0,78,0,0,0,0,352,0
-2026-10,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,140,0,33,0,0,1,0,140,0
+2026-10,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,306,0,74,0,0,1,0,306,0
+2026-11,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,327,15,91,0,0,0,0,327,15
+2026-12,Les emplois de l'inclusion,GIP Plateforme de l'inclusion,261,0,72,0,0,0,0,261,0
 2024-10,Collectif Objets,Ministère de la Culture,17,0,4,0,0,0,0,74,0
 2024-11,Collectif Objets,Ministère de la Culture,4,0,2,0,0,0,0,9,0
 2024-12,Collectif Objets,Ministère de la Culture,44,0,2,0,0,0,0,89,0
@@ -699,6 +699,8 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-08,Collectif Objets,Ministère de la Culture,0,0,0,0,0,0,0,0,0
 2026-09,Collectif Objets,Ministère de la Culture,0,0,0,0,0,0,0,0,0
 2026-10,Collectif Objets,Ministère de la Culture,0,0,0,0,0,0,0,0,0
+2026-11,Collectif Objets,Ministère de la Culture,0,0,0,0,0,0,0,0,0
+2026-12,Collectif Objets,Ministère de la Culture,1,0,0,0,0,0,0,3,0
 2024-10,France Chaleur Urbaine,Ministère de la Transition écologique,31,0,7,0,0,0,0,162,0
 2024-11,France Chaleur Urbaine,Ministère de la Transition écologique,49,0,9,0,0,0,0,340,0
 2024-12,France Chaleur Urbaine,Ministère de la Transition écologique,35,0,7,0,0,0,0,76,0
@@ -723,7 +725,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,France Chaleur Urbaine,Ministère de la Transition écologique,31,0,9,0,0,0,0,207,0
 2026-08,France Chaleur Urbaine,Ministère de la Transition écologique,1,0,0,0,0,0,0,1,0
 2026-09,France Chaleur Urbaine,Ministère de la Transition écologique,37,0,3,0,0,0,0,137,0
-2026-10,France Chaleur Urbaine,Ministère de la Transition écologique,11,0,3,0,0,0,0,27,0
+2026-10,France Chaleur Urbaine,Ministère de la Transition écologique,44,0,8,0,0,0,0,121,0
+2026-11,France Chaleur Urbaine,Ministère de la Transition écologique,33,0,4,0,0,0,0,117,0
+2026-12,France Chaleur Urbaine,Ministère de la Transition écologique,43,0,10,0,0,0,0,81,0
 2024-10,Nos Gestes Climat,ADEME,3,0,1,0,0,0,0,4,0
 2024-11,Nos Gestes Climat,ADEME,6,0,0,0,0,0,0,6,0
 2024-12,Nos Gestes Climat,ADEME,2,0,0,0,0,0,0,2,0
@@ -748,32 +752,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,Nos Gestes Climat,ADEME,40,0,9,0,0,0,0,40,0
 2026-08,Nos Gestes Climat,ADEME,46,0,15,0,0,0,0,46,0
 2026-09,Nos Gestes Climat,ADEME,82,3,5,0,0,0,0,82,3
-2026-10,Nos Gestes Climat,ADEME,22,1,4,1,0,0,0,22,1
-2024-10,Aides jeunes (1jeune1solution),beta.gouv,17,0,6,0,0,0,0,17,0
-2024-11,Aides jeunes (1jeune1solution),beta.gouv,22,0,7,0,0,0,0,22,0
-2024-12,Aides jeunes (1jeune1solution),beta.gouv,10,0,3,0,0,0,0,10,0
-2025-01,Aides jeunes (1jeune1solution),beta.gouv,24,0,8,0,0,0,0,24,0
-2025-02,Aides jeunes (1jeune1solution),beta.gouv,14,0,1,0,0,0,0,14,0
-2025-03,Aides jeunes (1jeune1solution),beta.gouv,14,0,2,0,0,0,0,14,0
-2025-04,Aides jeunes (1jeune1solution),beta.gouv,10,0,2,0,0,0,0,10,0
-2025-05,Aides jeunes (1jeune1solution),beta.gouv,6,0,1,0,0,0,0,6,0
-2025-06,Aides jeunes (1jeune1solution),beta.gouv,8,0,3,0,0,0,0,8,0
-2025-07,Aides jeunes (1jeune1solution),beta.gouv,7,0,0,0,0,0,0,7,0
-2025-08,Aides jeunes (1jeune1solution),beta.gouv,15,0,4,0,0,0,0,15,0
-2025-09,Aides jeunes (1jeune1solution),beta.gouv,1,0,1,0,0,0,0,1,0
-2025-10,Aides jeunes (1jeune1solution),beta.gouv,9,0,1,0,0,0,0,9,0
-2025-11,Aides jeunes (1jeune1solution),beta.gouv,6,0,2,0,1,0,0,6,0
-2025-12,Aides jeunes (1jeune1solution),beta.gouv,6,0,0,0,0,0,0,6,0
-2026-01,Aides jeunes (1jeune1solution),beta.gouv,8,0,4,0,0,0,0,8,0
-2026-02,Aides jeunes (1jeune1solution),beta.gouv,9,0,2,0,0,0,0,9,0
-2026-03,Aides jeunes (1jeune1solution),beta.gouv,10,0,5,0,0,0,0,10,0
-2026-04,Aides jeunes (1jeune1solution),beta.gouv,16,0,5,0,0,0,0,16,0
-2026-05,Aides jeunes (1jeune1solution),beta.gouv,4,0,1,0,1,0,0,4,0
-2026-06,Aides jeunes (1jeune1solution),beta.gouv,5,0,1,0,1,0,0,5,0
-2026-07,Aides jeunes (1jeune1solution),beta.gouv,13,0,1,0,0,0,0,13,0
-2026-08,Aides jeunes (1jeune1solution),beta.gouv,39,5,1,0,0,0,0,39,5
-2026-09,Aides jeunes (1jeune1solution),beta.gouv,14,1,0,0,0,0,0,14,1
-2026-10,Aides jeunes (1jeune1solution),beta.gouv,3,1,0,0,0,0,0,3,1
+2026-10,Nos Gestes Climat,ADEME,37,2,9,2,1,0,2,37,2
+2026-11,Nos Gestes Climat,ADEME,54,4,12,3,0,0,1,54,4
+2026-12,Nos Gestes Climat,ADEME,61,6,14,4,0,0,0,61,6
 2024-10,adresse.data.gouv.fr,IGN / ANCT,0,0,0,0,0,0,0,0,0
 2024-11,adresse.data.gouv.fr,IGN / ANCT,34,0,10,0,0,0,0,157,0
 2024-12,adresse.data.gouv.fr,IGN / ANCT,10,0,3,0,0,0,0,37,0
@@ -798,7 +779,9 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-07,adresse.data.gouv.fr,IGN / ANCT,10,0,2,0,0,0,0,10,0
 2026-08,adresse.data.gouv.fr,IGN / ANCT,15,0,3,0,0,0,0,15,0
 2026-09,adresse.data.gouv.fr,IGN / ANCT,22,0,6,0,0,0,0,22,0
-2026-10,adresse.data.gouv.fr,IGN / ANCT,4,0,3,0,0,0,0,4,0
+2026-10,adresse.data.gouv.fr,IGN / ANCT,9,0,3,0,0,0,0,9,0
+2026-11,adresse.data.gouv.fr,IGN / ANCT,13,0,4,0,0,0,0,20,0
+2026-12,adresse.data.gouv.fr,IGN / ANCT,7,0,3,0,0,0,0,7,0
 2024-10,Gestion des subventions locales,beta.gouv,0,0,0,0,0,0,0,0,0
 2024-11,Gestion des subventions locales,beta.gouv,0,0,0,0,0,0,0,0,0
 2024-12,Gestion des subventions locales,beta.gouv,0,0,0,0,0,0,0,0,0
@@ -818,12 +801,14 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-02,Gestion des subventions locales,beta.gouv,28,0,11,0,3,0,0,1962,0
 2026-03,Gestion des subventions locales,beta.gouv,4,1,0,0,0,0,0,238,3
 2026-04,Gestion des subventions locales,beta.gouv,24,1,13,1,0,0,0,140,2
-2026-05,Gestion des subventions locales,beta.gouv,0,0,0,0,0,0,0,0,0
-2026-06,Gestion des subventions locales,beta.gouv,82,1,38,1,0,0,0,128,1
+2026-05,Gestion des subventions locales,beta.gouv,37,0,15,0,0,0,0,57,0
+2026-06,Gestion des subventions locales,beta.gouv,45,1,23,1,0,0,0,71,1
 2026-07,Gestion des subventions locales,beta.gouv,19,0,9,0,0,0,0,51,0
 2026-08,Gestion des subventions locales,beta.gouv,40,0,13,0,0,0,0,93,0
 2026-09,Gestion des subventions locales,beta.gouv,16,0,2,0,0,0,0,33,0
-2026-10,Gestion des subventions locales,beta.gouv,65,0,16,0,0,0,0,144,0
+2026-10,Gestion des subventions locales,beta.gouv,77,0,20,0,0,0,0,171,0
+2026-11,Gestion des subventions locales,beta.gouv,26,0,13,0,0,0,0,30,0
+2026-12,Gestion des subventions locales,beta.gouv,36,0,19,0,0,0,0,111,0
 2024-10,Bibliothèque Numérique,Ministère de l'Intérieur,1,0,1,0,0,0,0,1,0
 2024-11,Bibliothèque Numérique,Ministère de l'Intérieur,20,0,10,0,0,0,0,20,0
 2024-12,Bibliothèque Numérique,Ministère de l'Intérieur,7,0,0,0,0,0,0,7,0
@@ -849,6 +834,8 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-08,Bibliothèque Numérique,Ministère de l'Intérieur,0,0,0,0,0,0,0,0,0
 2026-09,Bibliothèque Numérique,Ministère de l'Intérieur,0,0,0,0,0,0,0,0,0
 2026-10,Bibliothèque Numérique,Ministère de l'Intérieur,0,0,0,0,0,0,0,0,0
+2026-11,Bibliothèque Numérique,Ministère de l'Intérieur,0,0,0,0,0,0,0,0,0
+2026-12,Bibliothèque Numérique,Ministère de l'Intérieur,0,0,0,0,0,0,0,0,0
 2024-10,Sites Faciles,DINUM,7,0,3,0,0,0,0,7,0
 2024-11,Sites Faciles,DINUM,4,0,0,0,0,0,0,4,0
 2024-12,Sites Faciles,DINUM,6,0,2,0,0,0,0,6,0
@@ -872,5 +859,88 @@ mois,service,groupe,changements,avec_claude,evolutions,evolutions_avec_claude,av
 2026-06,Sites Faciles,DINUM,32,0,13,0,0,0,0,32,0
 2026-07,Sites Faciles,DINUM,91,0,29,0,0,0,0,91,0
 2026-08,Sites Faciles,DINUM,18,1,9,1,0,0,0,22,1
-2026-09,Sites Faciles,DINUM,1,0,1,0,0,0,0,1,0
-2026-10,Sites Faciles,DINUM,0,0,0,0,0,0,0,0,0
+2026-09,Sites Faciles,DINUM,10,0,3,0,0,0,0,11,0
+2026-10,Sites Faciles,DINUM,31,0,8,0,0,0,0,31,0
+2026-11,Sites Faciles,DINUM,25,2,7,1,0,0,0,25,2
+2026-12,Sites Faciles,DINUM,0,0,0,0,0,0,0,0,0
+2024-10,Trackdéchets,Ministère de la Transition écologique,53,0,13,0,0,0,0,81,0
+2024-11,Trackdéchets,Ministère de la Transition écologique,57,0,15,0,0,0,0,76,0
+2024-12,Trackdéchets,Ministère de la Transition écologique,61,0,15,0,0,0,0,87,0
+2025-01,Trackdéchets,Ministère de la Transition écologique,63,0,13,0,0,0,0,90,0
+2025-02,Trackdéchets,Ministère de la Transition écologique,53,0,11,0,0,0,0,82,0
+2025-03,Trackdéchets,Ministère de la Transition écologique,51,0,9,0,0,0,0,135,0
+2025-04,Trackdéchets,Ministère de la Transition écologique,58,0,12,0,0,0,0,81,0
+2025-05,Trackdéchets,Ministère de la Transition écologique,51,0,4,0,0,0,0,73,0
+2025-06,Trackdéchets,Ministère de la Transition écologique,41,0,6,0,0,0,0,56,0
+2025-07,Trackdéchets,Ministère de la Transition écologique,79,0,12,0,0,0,0,120,0
+2025-08,Trackdéchets,Ministère de la Transition écologique,39,0,6,0,0,0,0,55,0
+2025-09,Trackdéchets,Ministère de la Transition écologique,62,0,14,0,0,0,0,72,0
+2025-10,Trackdéchets,Ministère de la Transition écologique,28,0,4,0,0,0,0,35,0
+2025-11,Trackdéchets,Ministère de la Transition écologique,25,0,6,0,0,0,0,36,0
+2025-12,Trackdéchets,Ministère de la Transition écologique,64,0,14,0,0,0,0,112,0
+2026-01,Trackdéchets,Ministère de la Transition écologique,33,0,6,0,0,0,0,47,0
+2026-02,Trackdéchets,Ministère de la Transition écologique,34,0,9,0,0,0,0,34,0
+2026-03,Trackdéchets,Ministère de la Transition écologique,27,0,11,0,0,0,0,39,0
+2026-04,Trackdéchets,Ministère de la Transition écologique,17,0,3,0,0,0,0,25,0
+2026-05,Trackdéchets,Ministère de la Transition écologique,20,0,7,0,1,0,0,56,0
+2026-06,Trackdéchets,Ministère de la Transition écologique,12,0,0,0,0,0,0,36,0
+2026-07,Trackdéchets,Ministère de la Transition écologique,38,0,16,0,1,0,0,93,0
+2026-08,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
+2026-09,Trackdéchets,Ministère de la Transition écologique,16,0,1,0,0,0,0,32,0
+2026-10,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
+2026-11,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
+2026-12,Trackdéchets,Ministère de la Transition écologique,0,0,0,0,0,0,0,0,0
+2024-10,Code du travail numérique,Ministère du Travail,26,0,10,0,0,0,2,26,0
+2024-11,Code du travail numérique,Ministère du Travail,36,0,12,0,0,0,3,36,0
+2024-12,Code du travail numérique,Ministère du Travail,29,0,5,0,0,0,1,29,0
+2025-01,Code du travail numérique,Ministère du Travail,23,0,1,0,0,0,0,23,0
+2025-02,Code du travail numérique,Ministère du Travail,20,0,4,0,0,0,0,22,0
+2025-03,Code du travail numérique,Ministère du Travail,14,0,4,0,0,0,0,14,0
+2025-04,Code du travail numérique,Ministère du Travail,14,0,5,0,1,0,0,14,0
+2025-05,Code du travail numérique,Ministère du Travail,14,0,7,0,0,0,0,14,0
+2025-06,Code du travail numérique,Ministère du Travail,16,0,3,0,0,0,0,16,0
+2025-07,Code du travail numérique,Ministère du Travail,26,0,6,0,0,0,0,26,0
+2025-08,Code du travail numérique,Ministère du Travail,18,0,3,0,0,0,0,18,0
+2025-09,Code du travail numérique,Ministère du Travail,37,0,7,0,0,0,0,37,0
+2025-10,Code du travail numérique,Ministère du Travail,38,0,5,0,0,0,0,38,0
+2025-11,Code du travail numérique,Ministère du Travail,19,0,10,0,0,0,0,19,0
+2025-12,Code du travail numérique,Ministère du Travail,55,0,7,0,0,0,0,55,0
+2026-01,Code du travail numérique,Ministère du Travail,34,0,12,0,1,0,0,34,0
+2026-02,Code du travail numérique,Ministère du Travail,30,0,9,0,0,0,0,30,0
+2026-03,Code du travail numérique,Ministère du Travail,33,0,11,0,0,0,0,33,0
+2026-04,Code du travail numérique,Ministère du Travail,35,3,11,1,0,0,0,35,3
+2026-05,Code du travail numérique,Ministère du Travail,18,0,3,0,0,0,0,18,0
+2026-06,Code du travail numérique,Ministère du Travail,34,2,4,0,0,0,0,34,2
+2026-07,Code du travail numérique,Ministère du Travail,33,2,9,1,0,0,0,33,2
+2026-08,Code du travail numérique,Ministère du Travail,10,0,4,0,0,0,0,10,0
+2026-09,Code du travail numérique,Ministère du Travail,16,1,9,1,0,0,0,16,1
+2026-10,Code du travail numérique,Ministère du Travail,8,0,4,0,0,0,0,8,0
+2026-11,Code du travail numérique,Ministère du Travail,0,0,0,0,0,0,0,0,0
+2026-12,Code du travail numérique,Ministère du Travail,0,0,0,0,0,0,0,0,0
+2024-10,Aides jeunes (1jeune1solution),beta.gouv,17,0,6,0,0,0,0,17,0
+2024-11,Aides jeunes (1jeune1solution),beta.gouv,22,0,7,0,0,0,0,22,0
+2024-12,Aides jeunes (1jeune1solution),beta.gouv,10,0,3,0,0,0,0,10,0
+2025-01,Aides jeunes (1jeune1solution),beta.gouv,24,0,8,0,0,0,0,24,0
+2025-02,Aides jeunes (1jeune1solution),beta.gouv,14,0,1,0,0,0,0,14,0
+2025-03,Aides jeunes (1jeune1solution),beta.gouv,14,0,2,0,0,0,0,14,0
+2025-04,Aides jeunes (1jeune1solution),beta.gouv,10,0,2,0,0,0,0,10,0
+2025-05,Aides jeunes (1jeune1solution),beta.gouv,6,0,1,0,0,0,0,6,0
+2025-06,Aides jeunes (1jeune1solution),beta.gouv,8,0,3,0,0,0,0,8,0
+2025-07,Aides jeunes (1jeune1solution),beta.gouv,7,0,0,0,0,0,0,7,0
+2025-08,Aides jeunes (1jeune1solution),beta.gouv,15,0,4,0,0,0,0,15,0
+2025-09,Aides jeunes (1jeune1solution),beta.gouv,1,0,1,0,0,0,0,1,0
+2025-10,Aides jeunes (1jeune1solution),beta.gouv,9,0,1,0,0,0,0,9,0
+2025-11,Aides jeunes (1jeune1solution),beta.gouv,6,0,2,0,1,0,0,6,0
+2025-12,Aides jeunes (1jeune1solution),beta.gouv,6,0,0,0,0,0,0,6,0
+2026-01,Aides jeunes (1jeune1solution),beta.gouv,8,0,4,0,0,0,0,8,0
+2026-02,Aides jeunes (1jeune1solution),beta.gouv,9,0,2,0,0,0,0,9,0
+2026-03,Aides jeunes (1jeune1solution),beta.gouv,10,0,5,0,0,0,0,10,0
+2026-04,Aides jeunes (1jeune1solution),beta.gouv,16,0,5,0,0,0,0,16,0
+2026-05,Aides jeunes (1jeune1solution),beta.gouv,4,0,1,0,1,0,0,4,0
+2026-06,Aides jeunes (1jeune1solution),beta.gouv,5,0,1,0,1,0,0,5,0
+2026-07,Aides jeunes (1jeune1solution),beta.gouv,13,0,1,0,0,0,0,13,0
+2026-08,Aides jeunes (1jeune1solution),beta.gouv,39,5,1,0,0,0,0,39,5
+2026-09,Aides jeunes (1jeune1solution),beta.gouv,14,1,0,0,0,0,0,14,1
+2026-10,Aides jeunes (1jeune1solution),beta.gouv,3,1,0,0,0,0,0,3,1
+2026-11,Aides jeunes (1jeune1solution),beta.gouv,0,0,0,0,0,0,0,0,0
+2026-12,Aides jeunes (1jeune1solution),beta.gouv,0,0,0,0,0,0,0,0,0
