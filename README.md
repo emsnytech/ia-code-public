@@ -18,7 +18,7 @@ Site : https://emsnytech.github.io/ia-code-public/
 - Le volume reste **concentré** : 821 des 1 036 changements avec Claude (79 %) viennent de Démarche Numérique.
 - **Hors Démarche Numérique, la hausse est nette** : sur les dépôts relus, 81 changements signés d'octobre à décembre 2026 (1,6 % du total), contre 9 de juillet à septembre (0,2 %).
 - **Chez Démarche Numérique**, la part de Claude dans les évolutions recule au 4e trimestre 2026, mais elle passe de 56 % à 60 % tous changements confondus (3e et 4e trimestres).
-- **Peu de traces ne veut pas dire peu d'IA** : Docs (La Suite) interdit depuis juillet 2026 de citer une IA comme co-auteur d'un commit et demande de la déclarer dans la pull request. Fichiers a repris la règle en décembre.
+- **Peu de traces ne veut pas dire peu d'IA** : Docs (La Suite) interdit depuis juillet 2026 de citer une IA comme co-auteur d'un commit et demande de la déclarer dans la pull request. Fichiers a repris la règle en décembre. Dans Docs, 61 des 169 pull requests fusionnées du 1er octobre au 31 décembre 2026, hors robots, déclarent l'usage de l'IA (36 %) : voir `docs/data/services-publics/docs_pr_declarations_ia.csv`.
 
 ## Méthode
 
